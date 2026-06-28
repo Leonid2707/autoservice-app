@@ -1,0 +1,121 @@
+.back-button {
+  position: absolute;
+  top: 32px;
+  left: 48px;
+  z-index: 2;
+  border: none;
+  background: white;
+  color: #0b1f44;
+  padding: 14px 24px;
+  border-radius: 20px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-card {
+  position: relative;
+  z-index: 1;
+  width: 420px;
+  margin: 160px auto 0;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid #b9d7ff;
+  border-radius: 32px;
+  padding: 44px;
+  box-shadow: 0 25px 70px rgba(37, 99, 235, 0.12);
+  text-align: center;
+}
+
+.auth-card h1 {
+  font-size: 42px;
+  margin: 0 0 32px;
+}
+
+.auth-card button {
+  width: 100%;
+  margin-bottom: 14px;
+  padding: 16px;
+  border: none;
+  border-radius: 18px;
+  background: #2f7df6;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-card .guest-button {
+  background: white;
+  color: #0b1f44;
+  border: 1px solid #b9d7ff;
+}.dashboard-card {
+  width: 520px;
+}
+
+.dashboard-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 24px;
+}.dashboard {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  margin: 120px auto 0;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.dashboard-header h1 {
+  font-size: 48px;
+  margin: 0 0 10px;
+}
+
+.dashboard-header p {
+  color: #60708f;
+  font-size: 18px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.dashboard-item {
+  min-height: 150px;
+  border: 1px solid #b9d7ff;
+  background: rgba(255, 255, 255, 0.82);
+  border-radius: 28px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #0b1f44;
+  cursor: pointer;
+  box-shadow: 0 20px 55px rgba(37, 99, 235, 0.12);
+  transition: 0.25s ease;
+}
+
+.dashboard-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 28px 75px rgba(37, 99, 235, 0.18);
+}
+
+@media (max-width: 700px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-header h1 {
+    font-size: 36px;
+  }
+}
+.request-card {
+  background: white;
+  border: 1px solid #cfe0ff;
+  border-radius: 20px;
+  padding: 18px;
+  text-align: left;
+}
